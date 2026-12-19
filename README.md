@@ -1,6 +1,6 @@
 ### Akshat Kharbanda (The Business Backpacker)
 
-Akshat Kharbanda (The Business Backpacker) is a GTM and AI strategist based in Gurugram, India. He helps leaders pick the few AI bets worth making, builds the first version, and stays until people use it. INSEAD and BITS Pilani; formerly Novo Nordisk in Bengaluru, Copenhagen and London.
+Akshat Kharbanda (The Business Backpacker) is a product marketer and AI strategist based in Gurugram, India. He helps leaders pick the few AI bets worth making, builds the first version, and stays until people use it. INSEAD and BITS Pilani; formerly Novo Nordisk in Bengaluru, Copenhagen and London.
 
 **About me:** [akshatkharbanda.com/about](https://akshatkharbanda.com/about) · **Work:** [11 case studies](https://akshatkharbanda.com/work)
 
